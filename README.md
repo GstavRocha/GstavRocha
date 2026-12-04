@@ -9,24 +9,7 @@ ____________________________________________________
 <b>Communties:</b>
 
  * DIO Campus Expert
-  
 
-____________________________________________________
-
- 
-Preferred programming languages:
-<div align="center">
-
-
-
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=GstavRocha&langs_count=8&count_private=true&theme=midnight-purple&hide_border=false)
-Contributions:
-
-![Anurag's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=GstavRocha&show_icons=true&count_private=true&theme=midnight-purple&hide_border=true)
-
-</div>
-
-____________________________________________________
 
 =
 <h3 align="center">My Contact</h2>
