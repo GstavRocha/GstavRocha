@@ -7,11 +7,9 @@ ____________________________________________________
 
 
 <b>Communties:</b>
-
+ * [GDG Natal](https://gdg.community.dev/gdg-natal/)
  * DIO Campus Expert
 
-
-=
 <h3 align="center">My Contact</h2>
 <div align="center"> 
 
